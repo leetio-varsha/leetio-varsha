@@ -6,6 +6,7 @@ Front-end lead at a travel platform by day. Side projects live here.
 
 AI and agents
 - [claudeye](https://github.com/leetio-varsha/claudeye) — behavioral layer for Claude Code: hooks capture how you work, a local SQLite memory indexes it, an advisor proposes automations. CLI plus a Tauri desktop dashboard.
+- [Hodor](https://github.com/leetio-varsha/Hodor) — hands-free voice control for coding agent sessions: wake word, voiceprint, and a confirmation gate written in code, not in a prompt. Pipecat, Claude, local Russian voices compared.
 - [mastra-hotel-concierge](https://github.com/leetio-varsha/mastra-hotel-concierge) — hotel booking agent: typed tools, memory, a workflow that suspends for human confirmation, deterministic evals and tracing.
 - [virtual-tryon-studio](https://github.com/leetio-varsha/virtual-tryon-studio) — Next.js virtual try-on for a clothing store: IDM-VTON, FASHN, Grok, Gemini and GPT Image pipelines with an inpaint editor.
 - [voice-tutor-bot](https://github.com/leetio-varsha/voice-tutor-bot) — Telegram voice tutor for spoken Russian and English with per-word pronunciation scoring.
